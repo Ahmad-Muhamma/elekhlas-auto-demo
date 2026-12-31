@@ -9,8 +9,8 @@
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Rubik,sans-serif;background:#f4f7fb;color:#10233c;overflow-x:hidden}
 a{text-decoration:none;color:inherit}img{display:block;max-width:100%}
 .notice{background:#071b33;color:#dbe9f7;text-align:center;padding:9px 16px;font-size:13px;line-height:1.7}
-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);display:flex;align-items:center;gap:12px;padding:10px 18px;box-shadow:0 2px 18px rgba(7,27,51,.10)}
-.brand{display:flex;align-items:center;gap:12px;margin-inline-start:auto}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;box-shadow:0 2px 18px rgba(7,27,51,.10)}
+.brand{display:flex;align-items:center;gap:10px;margin:0}
 .brand img{width:auto;height:62px;max-width:160px;border-radius:12px;background:#fff}
 .brand b{font-size:21px;color:#0a2c52;display:block;line-height:1.25}.brand span{font-size:11px;letter-spacing:2px;color:#1b6fd1;font-weight:700}
 .burger{width:48px;height:48px;border:1px solid #c9d9ec;background:#fff;border-radius:14px;font-size:24px;cursor:pointer;color:#0a2c52;flex:none}
@@ -27,7 +27,8 @@ nav a{padding:13px 16px;border-radius:12px;font-weight:500}nav a:hover{backgroun
 h1{font-size:clamp(38px,8vw,68px);font-weight:800;line-height:1.25}h1 em{font-style:normal;color:#ffc44d}
 .hero p{font-size:clamp(16px,3.4vw,20px);line-height:1.95;margin:18px auto 28px;max-width:680px}
 .btn{display:inline-block;background:linear-gradient(135deg,#f5a623,#ffc44d);color:#231600;font-weight:800;padding:16px 34px;border-radius:999px;font-size:17px;border:0;cursor:pointer;font-family:inherit}
-.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.75);margin-inline-start:10px}
+.hero-btns{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.75);margin:0}
 .strip{position:absolute;z-index:3;bottom:0;left:0;right:0;background:rgba(7,27,51,.94);padding:14px 18px;text-align:center;line-height:1.9}
 .strip b{display:block;font-size:16px}.strip span{color:#ffc44d;font-weight:700;font-size:15px;display:block}
 section{padding:76px 20px}.wrap{max-width:1140px;margin:auto}
@@ -59,7 +60,7 @@ footer{background:#071b33;color:#cfe0f2;text-align:center;padding:44px 20px 110p
 .float svg{width:30px;height:30px;fill:#fff}
 .light{position:fixed;inset:0;background:rgba(3,10,22,.92);z-index:90;display:none;place-items:center;padding:20px}.light.on{display:grid}.light img{max-height:88vh;border-radius:18px}
 .hp{position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none}
-@media(max-width:760px){.cats,.steps{grid-template-columns:1fr}.grid,.branches{grid-template-columns:1fr}.brand b{font-size:18px}.btn.ghost{margin:12px 0 0}.finder{padding:22px}}
+@media(max-width:760px){.cats,.steps{grid-template-columns:1fr}.grid,.branches{grid-template-columns:1fr}header{padding:10px 14px;gap:8px}.brand{gap:8px}.brand img{height:52px;max-width:104px}.brand b{font-size:17px}.brand span{font-size:9px;letter-spacing:1.2px}.burger{width:46px;height:46px}.hero-btns{gap:12px}.btn{padding:15px 26px}.finder{padding:22px}}
 @media(prefers-reduced-motion:reduce){.slide img{animation:none}html{scroll-behavior:auto}}
 </style></head><body>
 <div class="notice">عينة تصوّر لمؤسسة الإخلاص — الصور توضيحية وتُستبدل بصور القطع الحقيقية وأسعارها عند الاتفاق</div>
@@ -76,7 +77,7 @@ footer{background:#071b33;color:#cfe0f2;text-align:center;padding:44px 20px 110p
 <div class="hero-in"><div class="eyebrow">التوفيقية والمعادي · شحن لجميع المحافظات</div>
 <h1>إنت في شغلك،<br><em>وقطعة غيارك في السكة</em></h1>
 <p>اختار ماركة عربيتك وموديلها وسنة الصنع ونوع الفتيس والقطعة، ويوصلنا طلبك جاهز على واتساب من غير أسئلة رايحة جاية. نأكدلك المتاح والسعر، وتجيلك لحد عندك.</p>
-<a class="btn" href="#finder">ابحث عن قطعتك</a><a class="btn ghost" href="#branches">فروعنا</a></div>
+<div class="hero-btns"><a class="btn" href="#finder">ابحث عن قطعتك</a><a class="btn ghost" href="#branches">فروعنا</a></div></div>
 <div class="strip"><b>جملة وقطاعي · التوفيقية والمعادي</b><span>قريب مننا؟ اسكوتر — محافظة تانية؟ شحن</span></div>
 </div>
 <section id="finder"><div class="wrap"><div class="kicker">باحث القطع</div><h2>قولنا عربيتك، ونجهزلك القطعة</h2><div class="rule"></div>
